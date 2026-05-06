@@ -1,0 +1,215 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(to bottom,#f8fff5,#ffffff);
+}
+
+/* LOGIN */
+
+.bg-login{
+background:linear-gradient(to right,#58cc02,#89e219);
+}
+
+.login-card{
+background:white;
+padding:40px;
+border-radius:30px;
+transition:0.3s;
+}
+
+.login-card:hover{
+transform:translateY(-5px);
+}
+
+.input-custom{
+padding:12px;
+border-radius:15px;
+}
+
+.btn-login{
+padding:12px;
+border-radius:15px;
+font-weight:bold;
+}
+
+/* HERO SECTION */
+
+.hero-section{
+padding:150px 0 100px;
+background:linear-gradient(to right,#e9ffd9,#ffffff);
+}
+
+.hero-title{
+font-size:60px;
+font-weight:800;
+color:#58cc02;
+}
+
+.hero-text{
+font-size:20px;
+margin-top:20px;
+color:#555;
+}
+
+.hero-img{
+width:85%;
+max-width:400px;
+}
+
+/* FEATURE */
+
+.feature-box{
+background:white;
+padding:35px;
+border-radius:25px;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.feature-box:hover{
+transform:translateY(-5px);
+}
+
+/* LANGUAGE */
+
+.language-section{
+background:linear-gradient(to right,#58cc02,#89e219);
+}
+
+.language-card{
+background:white;
+padding:20px;
+border-radius:20px;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.language-card img{
+width:80px;
+height:80px;
+object-fit:contain;
+}
+
+.language-card:hover{
+transform:translateY(-5px);
+}
+
+/* FOOTER */
+
+.footer{
+background:#ffffff;
+padding:20px;
+font-weight:500;
+border-top:1px solid #ddd;
+}
+
+/* DASHBOARD */
+
+.wrapper{
+display:flex;
+}
+
+.sidebar{
+width:260px;
+min-height:100vh;
+background:white;
+border-right:1px solid #ddd;
+}
+
+.menu{
+list-style:none;
+padding:0;
+}
+
+.menu li a{
+display:block;
+padding:15px 25px;
+text-decoration:none;
+color:#444;
+font-weight:600;
+transition:0.3s;
+}
+
+.menu li a:hover{
+background:#58cc02;
+color:white;
+}
+
+.main-content{
+flex:1;
+padding:30px;
+}
+
+.topbar{
+background:white;
+padding:20px;
+border-radius:20px;
+}
+
+.progress-card{
+background:white;
+padding:30px;
+border-radius:25px;
+text-align:center;
+transition:0.3s;
+}
+
+.progress-card:hover{
+transform:translateY(-5px);
+}
+
+.lesson-box{
+background:#f8f9fa;
+padding:20px;
+border-radius:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.profile-img{
+width:60px;
+height:60px;
+border-radius:50%;
+object-fit:cover;
+border:3px solid #58cc02;
+}
+
+.card{
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* GAMBAR BURUNG HANTU LOGIN */
+
+.mascot-img{
+width:320px;
+max-width:100%;
+display:block;
+margin:auto;
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
